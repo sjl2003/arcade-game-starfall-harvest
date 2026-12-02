@@ -1,6 +1,10 @@
 # STARFALL HARVEST — make.fun arcade-game entry (fresh post-opening build)
 
-Bounty: **Make the best arcade game** — https://make.fun/bounty/best-arcade-game-20261201-2000
+[![make.fun](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/sjl2003/arcade-game-starfall-harvest/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/sjl2003/arcade-game-starfall-harvest/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000)
+
+Bounty: **Make the best arcade game** — [https://make.fun/bounty/best-arcade-game-20261201-2000](https://make.fun/bounty/best-arcade-game-20261201-2000)
 - Opened Wed 2026-12-02 04:00 CST, ends Thu 2026-12-03 04:00 CST (page: "Ends Wed, Dec 2, 2026, 8:00 PM UTC")
 - $100 total, 50 paid places: 1st $20, 2nd $11, 3rd $7, 4th $5, 5th $3, 6th–14th $2, 15th–50th $1
 - Account: @sjl2003 (make.fun), Backpack wallet 9eyF...ZzyK already linked
